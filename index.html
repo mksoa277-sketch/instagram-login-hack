@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram Login Clone</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+  </head>
+  <body>
+    <main>
+      <!-- LEFT: Desktop only -->
+      <section class="left">
+        <i class="fa-brands fa-instagram"></i>
+        <h1>
+          Посмотрите, какими моментами из <br />
+          <span class="sp">
+            жизни поделились ваши<span class="s"> близкие </span><br
+          /></span>
+          <span class="spn">друзья.</span>
+        </h1>
+        <img
+          class="mockup"
+          src="./Screenshot_2026-01-25_171410-removebg-preview.png"
+          alt="App mockup"
+        />
+      </section>
+
+      <!-- RIGHT: Login form (full screen on mobile) -->
+      <section class="right">
+        <div class="login-container">
+          <!-- Logo only visible on mobile -->
+          <i class="fa-brands fa-instagram mobile-logo"></i>
+
+          <h2>Войти в Instagram</h2>
+
+          <form id="loginForm">
+            <input
+              type="text"
+              id="username"
+              placeholder="Имя пользователя, номер телефона или email..."
+              required
+            />
+            <input
+              type="password"
+              id="password"
+              placeholder="Пароль"
+              required
+            />
+            <button type="submit" class="btn-login">Войти</button>
+          </form>
+
+          <a href="#" class="forgot-password">Забыли пароль?</a>
+
+          <div class="social-login">
+            <i class="fa-brands fa-facebook-f"></i>
+            <span>Войти через Facebook</span>
+          </div>
+
+          <div class="create-account">Создать новый аккаунт</div>
+
+          <div class="meta-footer">
+            <i class="fa-solid fa-infinity"></i> Meta
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="footer-links">
+        <span>Meta</span><span>Информация</span><span>Блог</span
+        ><span>Вакансии</span> <span>Помощь</span><span>API</span
+        ><span>Конфиденциальность</span><span>Условия</span> <span>Места</span
+        ><span>Instagram Lite</span><span>Meta AI</span><span>Threads</span>
+      </div>
+      <div class="footer-bottom">
+        <span>Русский <i class="fa-solid fa-chevron-down"></i></span>
+        <span>© 2026 Instagram from Meta</span>
+      </div>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>

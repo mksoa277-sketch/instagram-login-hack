@@ -1,0 +1,341 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #080d11;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    display: flex;
+    width: 100%;
+    flex: 1;
+}
+
+/* ===== LEFT PANEL ===== */
+.left {
+    width: 57%;
+    background-color: #080d11;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 80px;
+    border-right: 1px solid #262626;
+}
+
+i.fa-instagram {
+    font-size: 80px;
+    background: linear-gradient(to right, #f58529, #dd2a7b, #8134af);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+h1 {
+    color: #fff;
+    font-size: 44px;
+    line-height: 1.2;
+}
+
+.s {
+    background: linear-gradient(to right, #f05a28, #e91e63, #a12a8f);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+}
+
+.spn {
+    background: linear-gradient(to right, #e91e63, #a12a8f, #6228d7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 600;
+    display: block;
+    margin-left: 180px;
+}
+
+.mockup {
+    margin-left: 140px;
+    margin-top: 30px;
+    width: 250px;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* ===== RIGHT PANEL ===== */
+.right {
+    width: 43%;
+    background-color: #0c151c;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 380px;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.login-container h2 {
+    text-align: left;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    background: transparent;
+    border: 1px solid #363636;
+    border-radius: 12px;
+    color: white;
+    margin-bottom: 12px;
+    outline: none;
+    font-size: 12px;
+}
+
+input::placeholder {
+    color: #8e8e8e;
+}
+
+input:focus {
+    border-color: #555;
+}
+
+.btn-login {
+    width: 100%;
+    padding: 12px;
+    background-color: #0272da;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    font-size: 14px;
+    transition: background 0.2s;
+}
+
+.btn-login:hover {
+    background-color: #0364c4;
+}
+
+.forgot-password {
+    display: block;
+    margin-top: 25px;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.social-login {
+    margin-top: 50px;
+    border: 1px solid #363636;
+    padding: 12px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+    transition: background 0.2s;
+}
+
+.social-login:hover {
+    background: rgba(255,255,255,0.05);
+}
+
+.social-login i {
+    color: #0095f6;
+}
+
+.create-account {
+    margin-top: 15px;
+    border: 1px solid #363636;
+    padding: 12px;
+    border-radius: 12px;
+    color: #0095f6;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.create-account:hover {
+    background: rgba(0,149,246,0.08);
+}
+
+.meta-footer {
+    margin-top: 60px;
+    color: #8e8e8e;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background-color: #080d11;
+    border-top: 1px solid #262626;
+    padding: 30px 20px;
+    text-align: center;
+    color: #8e8e8e;
+    font-size: 12px;
+}
+
+.footer-links {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px 15px;
+}
+
+.footer-links span {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.footer-links span:hover {
+    color: #ccc;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* ===== MOBILE LOGO (shown only on mobile) ===== */
+.mobile-logo {
+    display: none;
+    font-size: 50px;
+    background: linear-gradient(to right, #f58529, #dd2a7b, #8134af);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 24px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+    main {
+        flex-direction: column;
+    }
+
+    .left {
+        display: none;
+    }
+
+    .right {
+        width: 100%;
+        min-height: 100vh;
+        background-color: #080d11;
+        padding: 40px 20px 20px;
+        align-items: flex-start;
+        justify-content: flex-start;
+    }
+
+    .login-container {
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+        padding-top: 10px;
+    }
+
+    .mobile-logo {
+        display: block;
+    }
+
+    .login-container h2 {
+        font-size: 22px;
+        margin-bottom: 20px;
+    }
+
+    input {
+        padding: 15px 14px;
+        font-size: 14px;
+        border-radius: 14px;
+        margin-bottom: 14px;
+    }
+
+    .btn-login {
+        padding: 15px;
+        border-radius: 14px;
+        font-size: 16px;
+        margin-top: 6px;
+    }
+
+    .forgot-password {
+        margin-top: 20px;
+        font-size: 15px;
+    }
+
+    .social-login {
+        margin-top: 35px;
+        padding: 15px;
+        border-radius: 14px;
+        font-size: 15px;
+    }
+
+    .create-account {
+        margin-top: 12px;
+        padding: 15px;
+        border-radius: 14px;
+        font-size: 15px;
+    }
+
+    .meta-footer {
+        margin-top: 40px;
+        font-size: 13px;
+    }
+
+    footer {
+        padding: 25px 20px;
+    }
+
+    .footer-links {
+        gap: 8px 12px;
+        font-size: 11px;
+    }
+
+    .footer-bottom {
+        font-size: 11px;
+        gap: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .right {
+        padding: 30px 16px 16px;
+    }
+
+    .mobile-logo {
+        font-size: 44px;
+    }
+
+    .login-container h2 {
+        font-size: 20px;
+    }
+
+    input {
+        font-size: 13px;
+    }
+}
